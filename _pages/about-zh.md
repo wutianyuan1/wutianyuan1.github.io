@@ -23,6 +23,9 @@ description: "吴天元"
 
 最新动态
 ======
+- [11/2026] RSI 原生大模型推理引擎 [RSInfer](https://github.com/open-agent-infra/RSInfer) 现已开源！
+- [11/2026] [FourSight](https://arxiv.org/abs/2611.04887) 已上线 arXiv。
+- [09/2026] [AgentProf](https://os-for-agent.github.io/papers/AgenticOS_SOSP_2026_paper_27.pdf) 获得 [AgenticOS'26](https://os-for-agent.github.io/)（SOSP'26 Workshop）最佳论文奖。
 - [09/2026] [CPA]({{ '/files/NeurIPS26_CPA.pdf' | relative_url }}) 被 [NeurIPS'26](https://neurips.cc/Conferences/2026) 接收为 Poster。
 - [09/2026] [AgentProf](http://wutianyuan1.github.io/files/agenticos26-paper27.pdf) 将发表于 AgenticOS'26。
 - [09/2026] [Moye](https://wutianyuan1.github.io/files/sc26-echo.pdf) 将发表于 [SC'26](https://sc26.supercomputing.org/)。
@@ -61,3 +64,12 @@ description: "吴天元"
 </section>
 {% endif %}
 </div>
+
+学术服务
+======
+
+<ul>
+{% for item in site.data.service %}
+  <li><strong>{{ item.role_zh }}：</strong>{{ item.venues }}</li>
+{% endfor %}
+</ul>

@@ -51,6 +51,7 @@ Experience
 Awards
 ======
 * NSDI'26 Best Paper Award, USENIX Association, 2026.
+* Best Paper Award, AgenticOS Workshop (co-located with SOSP'26), 2026.
 * Research Travel Grant, HKUST, 2025.
 * Enhanced Redbird PhD Award, HKUST, 2024 and 2025.
 * Post-graduate Scholarship, HKUST, 2024.
@@ -58,6 +59,14 @@ Awards
 * Outstanding Undergraduate Thesis, ShanghaiTech University, 2021.
 * Outstanding Teaching Assistant Award, ShanghaiTech University, 2019, 2020, and 2021.
 * Second-class Scholarship, ShanghaiTech University, 2019.
+
+Academic Service
+======
+<ul>
+{% for item in site.data.service %}
+  <li><strong>{{ item.role_en }}:</strong> {{ item.venues }}</li>
+{% endfor %}
+</ul>
 
 Publications
 ======

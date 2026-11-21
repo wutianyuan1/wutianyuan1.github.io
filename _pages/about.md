@@ -24,6 +24,9 @@ Email: twubt [at] connect [dot] ust [dot] hk
 
 NEWS
 ======
+- [11/2026] [RSInfer](https://github.com/open-agent-infra/RSInfer), an RSI-native LLM serving engine, is now open-sourced!
+- [11/2026] [FourSight](https://arxiv.org/abs/2611.04887) is now accessible on arXiv.
+- [09/2026] [AgentProf](https://os-for-agent.github.io/papers/AgenticOS_SOSP_2026_paper_27.pdf) is honored with the Best Paper Award at [AgenticOS'26](https://os-for-agent.github.io/) (co-located with SOSP'26).
 - [09/2026] [CPA]({{ '/files/NeurIPS26_CPA.pdf' | relative_url }}) is accepted to [NeurIPS'26](https://neurips.cc/Conferences/2026) as a poster.
 - [09/2026] [AgentProf](http://wutianyuan1.github.io/files/agenticos26-paper27.pdf) will appear at AgenticOS'26.
 - [09/2026] [Moye](https://wutianyuan1.github.io/files/sc26-echo.pdf) will appear at [SC'26](https://sc26.supercomputing.org/).
@@ -62,3 +65,12 @@ RECENT POSTS
 </section>
 {% endif %}
 </div>
+
+ACADEMIC SERVICE
+======
+
+<ul>
+{% for item in site.data.service %}
+  <li><strong>{{ item.role_en }}:</strong> {{ item.venues }}</li>
+{% endfor %}
+</ul>
