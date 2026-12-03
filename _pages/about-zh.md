@@ -11,7 +11,7 @@ description: "吴天元"
 
 我是[香港科技大学（HKUST）](https://hkust.edu.hk/)计算机科学与工程系博士生，有幸师从[王威教授](https://www.cse.ust.hk/~weiwa/)。
 
-我的研究方向是机器学习系统，主要关注面向大规模训练的可靠系统框架，同时也在探索强化学习与智能体系统。攻读博士学位前，我于 2021 年获得[上海科技大学](https://www.shanghaitech.edu.cn/)信息科学与技术学院工学学士学位，随后在[微软亚洲研究院](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/)系统组实习，并获得“明日之星”奖。我曾获得 NSDI'26 最佳论文奖，并在 OSDI、NSDI、USENIX ATC 等顶级会议发表多篇论文。
+我的研究方向是机器学习系统，主要关注面向大规模训练的可靠系统框架，同时也在探索强化学习与智能体系统。我是开源 RSI 原生大模型推理引擎 [RSInfer](https://github.com/open-agent-infra/RSInfer) 的作者与维护者，致力于构建支持安全、秒级自我演化的推理基础设施，非常欢迎社区贡献、交流讨论与科研合作！攻读博士学位前，我于 2021 年获得[上海科技大学](https://www.shanghaitech.edu.cn/)信息科学与技术学院工学学士学位，随后在[微软亚洲研究院](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/)系统组实习，并获得“明日之星”奖。我曾获得 NSDI'26 最佳论文奖，并在 OSDI、NSDI、USENIX ATC 等顶级会议发表多篇论文。
 
 我希望生活不止于代码和系统，也能真切地感受每一天。徒步穿越青藏高原时体会的深沉寂静，以及[那些令人动容的旋律](https://wutianyuan1.github.io/markdown/)带来的情感共鸣，都提醒着我：生命短暂而偶有忧伤，其意义并不只在终点，更在于旅途本身的丰盈。
 
@@ -23,6 +23,7 @@ description: "吴天元"
 
 最新动态
 ======
+- [12/2026] 很荣幸获得[字节跳动奖学金（ByteDance Scholarship）](https://scholarship.bytedance.com/)（本年度 24 位获奖者之一，奖金 20 万元人民币 / 约 2.8 万美元）！
 - [11/2026] RSI 原生大模型推理引擎 [RSInfer](https://github.com/open-agent-infra/RSInfer) 现已开源！
 - [11/2026] [FourSight](https://arxiv.org/abs/2611.04887) 已上线 arXiv。
 - [09/2026] [AgentProf](https://os-for-agent.github.io/papers/AgenticOS_SOSP_2026_paper_27.pdf) 获得 [AgenticOS'26](https://os-for-agent.github.io/)（SOSP'26 Workshop）最佳论文奖。

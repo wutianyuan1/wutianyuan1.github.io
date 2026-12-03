@@ -12,7 +12,7 @@ redirect_from:
 
 I am a Ph.D. candidate in Computer Science and Engineering at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/). I am fortunate to be advised by [Prof. Wei Wang](https://www.cse.ust.hk/~weiwa/).
 
-My research is centered on machine learning systems. My primary focus is on building reliable frameworks for large-scale training. Concurrently, I am exploring reinforcement learning and agentic systems. Prior to my Ph.D., I received my B.E. from the [School of Information Science and Technology](https://sist.shanghaitech.edu.cn/sist_en/) at [ShanghaiTech University](https://www.shanghaitech.edu.cn/eng/) in 2021. I was then an intern at [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/)'s systems group, where I received the "Stars of the Future" award. I received the NSDI'26 Best Paper Award. I have published several research papers on top-tier conferences like OSDI, NSDI, and USENIX ATC.
+My research is centered on machine learning systems. My primary focus is on building reliable frameworks for large-scale training. Concurrently, I am exploring reinforcement learning and agentic systems. I am the creator and maintainer of [RSInfer](https://github.com/open-agent-infra/RSInfer), an open-source, RSI-native LLM serving engine built for fast, safe, and accountable self-improvement—contributions, discussions, and research collaborations are always welcome! Prior to my Ph.D., I received my B.E. from the [School of Information Science and Technology](https://sist.shanghaitech.edu.cn/sist_en/) at [ShanghaiTech University](https://www.shanghaitech.edu.cn/eng/) in 2021. I was then an intern at [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/)'s systems group, where I received the "Stars of the Future" award. I received the NSDI'26 Best Paper Award. I have published several research papers on top-tier conferences like OSDI, NSDI, and USENIX ATC.
 
 I strive to live beyond the realm of code and systems, to experience each day authentically, not merely to function. The profound silence felt while hiking the Tibetan plateau, the emotional resonance of [poignant rhythms](https://wutianyuan1.github.io/markdown/), are invaluable reminders that life, in its ephemeral and sometimes melancholic beauty, is defined not by its destination, but by the richness of the journey itself.
 
@@ -24,6 +24,7 @@ Email: twubt [at] connect [dot] ust [dot] hk
 
 NEWS
 ======
+- [12/2026] Honored to receive the [ByteDance Scholarship](https://scholarship.bytedance.com/) (one of 24 winners, CNY 200,000 / ~USD 28,000)!
 - [11/2026] [RSInfer](https://github.com/open-agent-infra/RSInfer), an RSI-native LLM serving engine, is now open-sourced!
 - [11/2026] [FourSight](https://arxiv.org/abs/2611.04887) is now accessible on arXiv.
 - [09/2026] [AgentProf](https://os-for-agent.github.io/papers/AgenticOS_SOSP_2026_paper_27.pdf) is honored with the Best Paper Award at [AgenticOS'26](https://os-for-agent.github.io/) (co-located with SOSP'26).
