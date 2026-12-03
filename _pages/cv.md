@@ -50,7 +50,7 @@ Experience
 
 Awards
 ======
-* ByteDance Scholarship (one of 24 winners, CNY 200,000 / ~USD 28,000), ByteDance, 2026.
+* ByteDance Scholarship (one of 24 winners, CNY 200,000 / ~USD 30,000), ByteDance, 2026.
 * NSDI'26 Best Paper Award, USENIX Association, 2026.
 * Best Paper Award, AgenticOS Workshop (co-located with SOSP'26), 2026.
 * Research Travel Grant, HKUST, 2025.

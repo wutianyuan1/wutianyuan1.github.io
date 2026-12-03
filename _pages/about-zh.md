@@ -23,7 +23,7 @@ description: "吴天元"
 
 最新动态
 ======
-- [12/2026] 很荣幸获得[字节跳动奖学金（ByteDance Scholarship）](https://scholarship.bytedance.com/)（本年度 24 位获奖者之一，奖金 20 万元人民币 / 约 2.8 万美元）！
+- [12/2026] 很荣幸获得[字节跳动奖学金（ByteDance Scholarship）](https://scholarship.bytedance.com/)（本年度 24 位获奖者之一，奖金 20 万元人民币 / 约 3 万美元）！
 - [11/2026] RSI 原生大模型推理引擎 [RSInfer](https://github.com/open-agent-infra/RSInfer) 现已开源！
 - [11/2026] [FourSight](https://arxiv.org/abs/2611.04887) 已上线 arXiv。
 - [09/2026] [AgentProf](https://os-for-agent.github.io/papers/AgenticOS_SOSP_2026_paper_27.pdf) 获得 [AgenticOS'26](https://os-for-agent.github.io/)（SOSP'26 Workshop）最佳论文奖。

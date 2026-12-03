@@ -24,7 +24,7 @@ Email: twubt [at] connect [dot] ust [dot] hk
 
 NEWS
 ======
-- [12/2026] Honored to receive the [ByteDance Scholarship](https://scholarship.bytedance.com/) (one of 24 winners, CNY 200,000 / ~USD 28,000)!
+- [12/2026] Honored to receive the [ByteDance Scholarship](https://scholarship.bytedance.com/) (one of 24 winners, CNY 200,000 / ~USD 30,000)!
 - [11/2026] [RSInfer](https://github.com/open-agent-infra/RSInfer), an RSI-native LLM serving engine, is now open-sourced!
 - [11/2026] [FourSight](https://arxiv.org/abs/2611.04887) is now accessible on arXiv.
 - [09/2026] [AgentProf](https://os-for-agent.github.io/papers/AgenticOS_SOSP_2026_paper_27.pdf) is honored with the Best Paper Award at [AgenticOS'26](https://os-for-agent.github.io/) (co-located with SOSP'26).
