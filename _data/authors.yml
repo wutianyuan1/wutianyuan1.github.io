@@ -1,0 +1,29 @@
+# Authors
+
+tianyuan_zh:
+  avatar        : "madoka.png"
+  name          : "吴天元"
+  bio           : "“于青萍之末，风露更婆娑。还以为此刻恰逢因果”"
+  location      : "中国香港"
+  employer      : "香港科技大学"
+  email         : "twubt@connect.ust.hk"
+  googlescholar : "https://scholar.google.com/citations?user=NLrqUgIAAAAJ"
+  orcid         : "https://orcid.org/0009-0003-1820-0828"
+  github        : "wutianyuan1"
+
+Name Name:
+  name        : "Name Name"
+  uri         : "http://name.com"
+  email       : "name@name.com"
+  bio         : "This is the first name."
+  avatar      : "bio-photo-2.jpg"
+  twitter     : "name"
+  google_plus : "Name"
+
+Name2 Name2:
+  name        : "Name2 Name2"
+  email       : "name2@name2.com"
+  bio         : "I ordered what?"
+  avatar      : "bio-photo.jpg"
+  twitter     : "name2"
+  google_plus : "Name"

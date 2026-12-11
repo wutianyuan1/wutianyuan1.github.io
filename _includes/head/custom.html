@@ -1,0 +1,164 @@
+{% include base_path %}
+
+{% if page.alternate_lang and page.alternate_url %}
+<link rel="alternate" hreflang="{{ page.alternate_lang }}" href="{{ page.alternate_url | absolute_url }}">
+{% endif %}
+
+<!-- start custom head snippets -->
+
+<link rel="apple-touch-icon" sizes="57x57" href="{{ base_path }}/images/apple-touch-icon-57x57.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="60x60" href="{{ base_path }}/images/apple-touch-icon-60x60.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="72x72" href="{{ base_path }}/images/apple-touch-icon-72x72.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="76x76" href="{{ base_path }}/images/apple-touch-icon-76x76.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="114x114" href="{{ base_path }}/images/apple-touch-icon-114x114.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="120x120" href="{{ base_path }}/images/apple-touch-icon-120x120.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="144x144" href="{{ base_path }}/images/apple-touch-icon-144x144.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="152x152" href="{{ base_path }}/images/apple-touch-icon-152x152.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ base_path }}/images/apple-touch-icon-180x180.png?v=M44lzPylqQ">
+<link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-32x32.png?v=M44lzPylqQ" sizes="32x32">
+<link rel="icon" type="image/png" href="{{ base_path }}/images/android-chrome-192x192.png?v=M44lzPylqQ" sizes="192x192">
+<link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-96x96.png?v=M44lzPylqQ" sizes="96x96">
+<link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-16x16.png?v=M44lzPylqQ" sizes="16x16">
+<link rel="manifest" href="{{ base_path }}/images/manifest.json?v=M44lzPylqQ">
+<link rel="mask-icon" href="{{ base_path }}/images/safari-pinned-tab.svg?v=M44lzPylqQ" color="#000000">
+<link rel="shortcut icon" href="/images/favicon.ico?v=M44lzPylqQ">
+<meta name="msapplication-TileColor" content="#000000">
+<meta name="msapplication-TileImage" content="{{ base_path }}/images/mstile-144x144.png?v=M44lzPylqQ">
+<meta name="msapplication-config" content="{{ base_path }}/images/browserconfig.xml?v=M44lzPylqQ">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
+
+
+<!-- Support for MatJax -->
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<!-- Publication list styles -->
+<style>
+.pub-item {
+  margin-bottom: 1.5em;
+  line-height: 1.6;
+}
+.pub-badge {
+  display: inline-block;
+  padding: 1px 8px;
+  margin-right: 6px;
+  font-size: 0.75em;
+  font-weight: 700;
+  color: #fff;
+  background-color: #7f8c8d;
+  border-radius: 4px;
+  vertical-align: middle;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+.pub-badge-osdi  { background-color: #1a5276; }
+.pub-badge-nsdi  { background-color: #117a65; }
+.pub-badge-atc   { background-color: #2874a6; }
+.pub-badge-mlsys { background-color: #6c3483; }
+.pub-badge-sc { background-color: #a04000; }
+.pub-badge-agenticos { background-color: #76448a; }
+.pub-badge-socc  { background-color: #1e8449; }
+.pub-badge-icdcs { background-color: #b7950b; }
+.pub-badge-tpds  { background-color: #196f3d; }
+.pub-badge-arxiv { background-color: #7f8c8d; }
+.pub-authors {
+  font-size: 0.92em;
+  color: #333;
+}
+.pub-title {
+  font-weight: 700;
+  font-size: 1.05em;
+  margin: 2px 0;
+}
+.pub-title a {
+  color: #494e52;
+  text-decoration: none;
+}
+.pub-title a:hover {
+  color: #52adc8;
+  text-decoration: underline;
+}
+.pub-venue {
+  font-size: 0.88em;
+  color: #666;
+  font-style: italic;
+}
+.pub-links {
+  font-size: 0.82em;
+  font-style: normal;
+}
+.pub-links a {
+  color: #52adc8;
+  margin-left: 4px;
+  text-decoration: none;
+}
+.pub-links a:hover {
+  text-decoration: underline;
+}
+.pub-award {
+  display: inline-block;
+  font-size: 0.78em;
+  font-weight: 600;
+  color: #c0392b;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.home-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(15rem, 0.8fr);
+  gap: 2.5rem;
+  align-items: start;
+  margin-top: 1.75rem;
+}
+.home-columns-single {
+  grid-template-columns: minmax(0, 1fr);
+}
+.home-column > h1:first-child {
+  margin-top: 0;
+}
+.home-column > ul:not(.home-post-list) {
+  padding-left: 1.25rem;
+}
+.home-post-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.home-post-list li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+.home-post-list li:first-child {
+  padding-top: 0;
+}
+.home-post-title {
+  display: block;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.home-post-list time {
+  display: block;
+  margin-top: 0.2rem;
+  color: #7a8288;
+  font-size: 0.78em;
+}
+.home-post-list p {
+  margin: 0.35rem 0 0;
+  color: #555;
+  font-size: 0.88em;
+  line-height: 1.45;
+}
+.home-posts-more {
+  font-size: 0.88em;
+}
+@media (max-width: 900px) {
+  .home-columns {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}
+</style>
+
+<!-- end custom head snippets -->
